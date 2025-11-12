@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Básicos</title>
+    <link rel="icon" href="../img/icon.ico">
+    <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+<body>
+    <header> 
+    <nav> 
+        <div class="logo">
+            <img src="../img/icon.ico" alt="logo">
+        </div>
+        <ul>
+            <li><a href="../index.html">INICIO</a></li>
+            <li><a href="basicos.html">BASICOS</a></li>
+            <li><a href="rollos.html">ROLLOS</a></li>
+            <li><a href="camaras.html">CAMARAS</a></li>
+            <li><a href="#">TUTORIALES</a></li>
+        </ul>
+    </nav>
+       
+    </header>
+        <main> 
+<section class="tutoriales-basicos">
+  <div class="contenedor-tutoriales">
+    <h2 class="titulo-tutoriales">TUTORIALES BÁSICOS PARA EMPEZAR</h2>
+    <p class="texto-tutoriales">
+      Si estás dando tus primeros pasos en la fotografía analógica, esta sección es para vos.  
+      Acá vas a encontrar tutoriales simples y visuales para aprender lo esencial:  
+      cómo cargar un rollo, cómo rebobinarlo correctamente y cómo escanear tus negativos.
+      Todo explicado de forma clara y con ejemplos prácticos, para que puedas disfrutar  
+      de la experiencia analógica sin miedo a equivocarte.
+    </p>
+  </div>
+</section>
+
+
+            <section class="tutorial-cargar-rollo">
+  <div class="video-lado">
+    <!-- Imagen + botón -->
+    <div class="video-container" id="videoContainer">
+      <img
+        src="../img/carga rollo 1.jpg"
+        alt="Cargar un rollo"
+        class="preview-image"
+        id="previewImage"
+      />
+      <button class="play-button" id="playButton">▶ Ver video</button>
+    </div>
+  </div>
+
+  <div class="texto-lado">
+    <h2 class="titulo-tutorial">CARGAR UN ROLLO</h2>
+    <p class="texto-tutorial">
+      Aprendé paso a paso cómo cargar correctamente un rollo de 35 mm.  
+      Este proceso es fundamental para evitar que se vele la película o se rompa la banda.  
+      En el video vas a ver cómo hacerlo con calma, asegurándote de que el carrete  
+      encaje bien y el avance funcione antes de cerrar la tapa.
+    </p>
+  </div>
+</section>
+
+<section class="tutorial-escanear">
+  <div class="texto-lado texto-blanco">
+    <h2 class="titulo-tutorial">ESCANEAR NEGATIVOS</h2>
+    <p class="texto-tutorial">
+      Digitalizar tus negativos te permite compartir, editar y conservar tus fotos analógicas 
+      sin perder su esencia. Hay muchas formas de hacerlo, desde escáneres especializados 
+      hasta adaptadores para cámaras digitales o incluso con tu celular. 
+      En este tutorial te mostramos paso a paso cómo escanear tus negativos y obtener 
+      el mejor resultado posible.
+    </p>
+  </div>
+
+  <div class="video-lado">
+    <div class="video-container">
+      <img src="../img/negativos.jpg" alt="Escanear negativos" class="preview-image">
+      <button class="play-button" onclick="mostrarVideo2()">Ver video</button>
+      <iframe id="video2" width="560" height="315" 
+        src="" 
+        title="Video escanear negativos"
+        frameborder="0" allowfullscreen
+        style="display: none;">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<script>
+  const playButton = document.getElementById('playButton');
+  const videoContainer = document.getElementById('videoContainer');
+  const previewImage = document.getElementById('previewImage');
+
+  playButton.addEventListener('click', () => {
+    videoContainer.innerHTML = `
+      <iframe width="100%" height="340"
+        src="https://www.youtube.com/embed/dwPYUgJeAgs?autoplay=1"
+        title="Cargar un rollo"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>`;
+  });
+
+  function mostrarVideo2() {
+    const videoContainer = document.querySelector('.tutorial-escanear .video-container');
+    const video = videoContainer.querySelector('#video2');
+    const preview = videoContainer.querySelector('.preview-image');
+    const button = videoContainer.querySelector('.play-button');
+
+    video.src = "https://www.youtube.com/embed/AsPYS2c1z3U?autoplay=1";
+    preview.style.display = "none";
+    button.style.display = "none";
+    video.style.display = "block";
+  }
+</script>
+
+
+
+
+
+
+        </main>
+        <aside></aside>
+        <footer>
+            <div class="footer-contacto">
+    <h4 class="contacto">Contacto</h4>
+    <p>Email: info@analog.com</p>
+    <p>Tel: +54 9 11 6420 8905</p>
+  </div>
+
+  <div class="footer-redes">
+    <h4 class="redes">Nuestras redes</h4>
+    <p>Instagram: @analog</p>
+    <p>Facebook: /analog</p>
+  </div>
+        </footer>
+
+</body>

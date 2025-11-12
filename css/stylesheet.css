@@ -1,0 +1,1095 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+/* FUENTE PERSONALIZADA */
+@font-face {
+  font-family: 'MiFuente';
+  src: url('../font/krungthep.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'MiFuenteFrase'; /* le das un nombre */
+  src: url('../font/Helvetica\ Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MiFuenteSubti'; /* le das un nombre */
+  src: url('../font/Helvetica\ Regular.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* TITULO PRINCIPAL */
+.titulo-inicio {
+  font-family: 'MiFuente', sans-serif;
+  font-size: 16dvw;
+  margin-bottom: 0;
+  margin-top: 5%;
+}
+header {
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Contenedor de la imagen */
+.primeraimg {
+  position: relative;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw; /* elimina márgenes laterales del body */
+  margin-right: -50vw;
+  overflow: hidden;
+}
+
+/* Imagen */
+.primeraimg img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+.logo img {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  padding-bottom: 30px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  background-color: rgb(198, 238, 155);
+  height: 58px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+
+nav a {
+  font-family: 'Adelle Sans Devanagari', sans-serif;
+  font-size: 1rem;
+  text-decoration: none;
+  color: black;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 15px;
+}
+
+/* MAIN */
+main {
+  background-color: rgb(255, 255, 255);
+  padding: 20px 0;
+}
+
+/* SECCIÓN PORQUE ANALOGICO */
+.nosotros {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  width: 100%;
+  margin: 0;
+}
+
+/* IMAGEN IZQUIERDA */
+.imagenuno {
+  flex: 1;
+}
+
+.imagenuno img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  max-width: fit-content;
+}
+
+/* LADO DERECHO */
+.lado-derecho {
+  flex: 1.5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+  max-height: 100%;
+}
+
+/* BLOQUE DE TEXTO */
+.texto {
+  padding: 50px;
+  background-color: rgb(198, 238, 155);
+  text-align: right;
+  border-radius: 0;
+}
+
+/* TÍTULO */
+.texto h2 {
+  font-size: 2rem;
+  margin-bottom: 17px;
+  font-weight: 700;
+  color: #2b2b2b;
+}
+
+/* PÁRRAFO */
+.texto p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+}
+
+/* IMAGEN ABAJO (DERECHA) */
+.imagen-derecha {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+  max-width: fit-content;
+}
+
+/* FOOTER */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: rgb(198, 238, 155);
+  padding: 40px 40px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.footer-contacto {
+  margin-left: 220px;
+}
+
+.footer-redes {
+  margin-right: 220px;
+}
+
+footer h4 {
+  line-height: 3.5;
+  font-size: 1.4rem;
+}
+
+footer p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* ---- Sección Frase ---- */
+.frase {
+  background-color: rgb(198, 238, 155); /* verde menta */
+  padding: 40px 10px; /* alto y laterales */
+  text-align: center;
+  margin: 20px 0;
+}
+
+.frase h1 {
+  color: #2d2d2d;
+  font-family: 'MiFuenteSubti', sans-serif;
+  font-size: 2.4rem; /* más grande y visible */
+  font-weight: 600;
+  display: inline-block;
+  max-width: 80%; /* para que no se estire demasiado en pantallas grandes */
+  line-height: 1.2;
+}
+
+.porque-analogico {
+  background-color: white;
+  padding: 80px 100px;
+}
+
+.explora {
+  background-color: white;
+  padding: 0px 0px;
+  display: flex;
+  justify-content: center;
+  margin-top: 0%;
+}
+
+.explora-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.explora-texto {
+  flex: 2;
+  margin-left: 5%;
+}
+
+.explora-texto h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2b2b2b;
+}
+
+.explora-texto p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+}
+
+.explora-imagen {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 17px;
+  padding: 0;
+  max-width: fit-content;
+}
+
+.explora-imagen img {
+  width: 50vw;         /* la imagen sigue ocupando la mitad del ancho */
+  height: auto;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 0;
+  display: block;
+  position: relative;
+  right: 0;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .explora-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .explora-imagen {
+    margin-top: 20px;
+  }
+}
+.nosotros-final {
+  display: flex;
+  gap: 35px;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: white;
+  padding: 0;
+  margin: 0;
+}
+
+/* Contenedor de imágenes */
+.nosotros-imagenes {
+  display: flex;
+  flex: 1;
+  gap: 15px; /* espacio entre imágenes */
+}
+
+.nosotros-imagenes img {
+  width: 50%; /* dos imágenes iguales una al lado de la otra */
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+  display: block;
+}
+
+
+/* Cuadro de texto verde */
+.nosotros-cuadro {
+  flex: 1;
+  background-color: rgb(198, 238, 155);
+  padding: 40px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.nosotros-cuadro h2 {
+  font-size: 2rem;
+  margin-bottom: 17px;
+  color: #2b2b2b;
+}
+
+.nosotros-cuadro p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+}
+.galeria-nosotros {
+  width: 100vw; /* ocupa todo el ancho visible */
+  margin: 20px 0 0 0; /* espacio arriba respecto a la sección anterior */
+  padding: 0;
+  overflow: hidden; /* por si algo sobresale */
+}
+
+.galeria-fila {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+  gap: 20px; /* separación entre imágenes */
+  margin: 0;
+  padding: 0;
+}
+
+.galeria-fila img {
+  width: calc((100% - 20px) / 2); /* las dos imágenes ocupan todo el ancho */
+  height: auto; /* mantiene proporciones naturales */
+  object-fit: cover; /* rellena sin deformar */
+  display: block;
+}
+
+.basicos-intro {
+  background-color: #fff;
+  padding: 50px 20px; /* ahora hay menos espacio a los lados */
+  display: flex;
+  justify-content: center;
+  margin-top: 2%;
+}
+
+.contenedor-basicos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 85%;
+  width: 100%;
+}
+
+.titulo-basicos {
+  font-size: 2.5rem;
+  color: #2b2b2b;
+  flex: 1.5;
+  text-align: left;
+}
+
+.texto-basicos {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+  flex: 1.5;
+}
+h2 {
+  font-family: 'MiFuenteSubti', sans-serif;
+  font-size: 2.5rem !important;
+  line-height: 1.1 !important;
+  color: #333;
+}
+.imagen-horizontal-final {
+  width: 100vw;        /* ocupa todo el ancho de la pantalla */
+  margin: 0;
+  padding: 0;
+  overflow: hidden;     /* recorta si la imagen es más grande */
+  margin-bottom: 20px;
+}
+
+.imagen-horizontal-final img {
+  width: 100%;
+  height: 380px;        /* ajustá el alto según el efecto que quieras */
+  object-fit: cover;    /* recorta sin deformar */
+  object-position: center; /* podés cambiar a 'top' o 'bottom' si querés otra parte visible */
+  display: block;
+}
+.section-header {
+  background-color: rgb(198, 238, 155); /* verde menta */
+  padding: 40px 10px; /* alto y laterales */
+  text-align: center;
+  margin: 20px 0;
+}
+.iso-section {
+  display: flex;
+  padding: 0px 0px;
+  width: 100%;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.iso-images {
+  display: flex;
+  flex-direction: column;
+  flex: 0.98; /* ocupa el lado izquierdo */
+}
+
+.top-images {
+  display: flex;
+  flex: 1;             /* ocupa todo el espacio disponible vertical del bloque */
+  gap: 15px;        /* define que la altura de las imágenes de arriba sea la mitad del contenedor principal */
+}
+
+.top-images img {
+  flex: 1;             /* cada imagen ocupa la mitad del espacio horizontal */
+  width: 48%;
+  height: auto;        /* altura igual al contenedor */
+  object-fit: contain; /* mantiene toda la imagen sin recortarla */
+  object-fit: cover;
+  margin: 0;
+  border-radius: 0;
+  max-width: fit-content;
+}
+.bottom-image {
+  display: flex;
+  width: 100%;
+  height: auto;
+  margin-top: 15px;
+}
+.bottom-image img {
+  width: 100%;
+  height: auto; 
+  object-fit: cover;
+}
+
+.iso-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centrado vertical */
+  align-items: flex-end;  
+  margin-right: 9%;
+}
+
+.iso-text h2 {
+  text-align: right;
+  margin-bottom: 15px;
+}
+.iso-text p {
+font-size: 1.15rem;
+line-height: 1.3;
+color: #333;
+margin-left: 5%;
+max-width: 90%;
+margin-bottom: 15px;
+text-align: justify;
+width: 100%;
+}
+
+.shutter-final {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: white;
+  padding: 0;
+  margin: 0;
+  margin-top: 15px;
+}
+
+/* Cuadro verde (texto a la izquierda) */
+.shutter-cuadro {
+  flex: 1.3;
+  background-color: rgb(198, 238, 155);
+  padding: 40px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.shutter-cuadro h2 {
+  font-size: 2rem;
+  margin-bottom: 17px;
+  color: #2b2b2b;
+  
+}
+
+.shutter-cuadro p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-bottom: 20px;
+}
+
+/* Bloque de imágenes (a la derecha) */
+.shutter-imagenes {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 15px;
+  margin: 0;
+}
+
+.shutter-imagenes img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+  display: block;
+}
+.apertura-diafragma {
+  display: flex;
+  gap: 35px;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: white;
+  padding: 0;
+  margin: 0;
+}
+
+.apertura-imagenes {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px; /* espacio entre imágenes */
+}
+
+.apertura-imagenes img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.apertura-cuadro {
+  flex: 1.3; /* un poco más ancho que las imágenes */
+  background-color: white;
+  padding: 40px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.apertura-cuadro h2 {
+  font-size: 2rem;
+  margin-bottom: 17px;
+  color: #2b2b2b;
+}
+
+.apertura-cuadro p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 15px; /* separación entre párrafos */
+}
+.rollos-intro {
+  display: flex;
+  gap: 35px;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: white;
+  padding: 0;
+  margin-top: 3.5%;
+}
+
+.rollos-imagen {
+  flex: 0.5;
+}
+
+.rollos-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.rollos-texto {
+  flex: 1.2; /* un poco más ancho para equilibrar visualmente */
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rollos-texto h2 {
+  font-size: 2rem;
+  margin-bottom: 17px;
+  color: #2b2b2b;
+}
+
+.rollos-texto p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+.blancoynegro {
+  display: flex;
+  gap: 15px;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: white;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Cuadro de texto */
+.blancoynegro-cuadro {
+  flex: 1.3; /* un poco más ancho que las imágenes */
+  background-color: rgb(198, 238, 155);
+  padding: 50px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.blancoynegro-cuadro h2 {
+  font-size: 2.rem;
+  color: #2b2b2b;
+  margin-bottom: 20px;
+}
+
+.blancoynegro-cuadro p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* Imágenes */
+.blancoynegro-imagenes {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.blancoynegro-imagenes img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+.color {
+  display: flex;
+  gap: 35px;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: white;
+  padding: 0;
+  margin-top: 15px;
+}
+
+/* Imágenes */
+.color-imagenes {
+  display: flex;
+  flex: 1.4;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.color-imagenes img {
+  width: 50%; /* dos imágenes iguales una al lado de la otra */
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+}
+
+/* Cuadro de texto */
+.color-cuadro {
+  flex: 1.1;
+  padding: 50px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.color-cuadro h2 {
+  font-size: 2.5rem;
+  color: #2b2b2b;
+  margin-bottom: 20px;
+}
+
+.color-cuadro p {
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* ---- Sección Tipos de Cámaras ---- */
+.tipos-camaras {
+  background-color: #fff;
+  padding: 0;
+  margin: 0;
+}
+
+.imagen-camaras {
+  width: 100%;
+  overflow: hidden;
+}
+
+.imagen-camaras img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Contenedor de texto dividido en dos columnas */
+.contenedor-camaras {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 60px;
+}
+
+.titulo-camaras {
+  font-size: 2.5rem;
+  color: #2b2b2b;
+  flex: 1.3;
+  text-align: left;
+}
+
+.texto-camaras {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.5;
+  text-align: justify;
+  flex: 1.5;
+}
+
+
+.camaras-35mm {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  margin-top: 55px;
+}
+
+/* Imágenes a la izquierda */
+.camaras-35mm-imagenes {
+  flex: 1.5;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.camaras-35mm-imagenes img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0;
+  display: block;
+  margin: 0;
+}
+
+/* Texto a la derecha con fondo verde */
+.camaras-35mm-texto {
+  flex: 1;
+  background-color: rgb(198, 238, 155);
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: right;
+}
+
+.camaras-35mm-texto h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2b2b2b;
+}
+
+.camaras-35mm-texto p {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: #333;
+  text-align: justify;
+}
+
+.medio-formato {
+  background-color: #fff;
+  padding: 15px 0; /* sin padding lateral */
+  margin: 0;
+}
+
+.contenedor-medio {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 35px;
+  width: 100%;
+}
+
+/* Texto a la izquierda */
+.texto-medio-contenedor {
+  flex: 1;
+  padding-left: 60px; /* un poco de aire al texto */
+  padding-right: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.titulo-medio {
+  font-size: 2.5rem;
+  color: #2b2b2b;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.texto-medio {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+/* Galería de imágenes pegada a la derecha */
+.galeria-medio {
+  flex: 1.2;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: stretch;
+  margin-right: 0;
+  padding-right: 0;
+}
+
+.galeria-medio img {
+  width: 50%; /* dos imágenes iguales */
+  height: 100%; /* misma altura */
+  object-fit: cover; /* sin deformar */
+  border-radius: 0;
+  margin: 0;
+  display: block;
+}
+
+.pointshoot {
+  background-color: #fff;
+  padding: 0px 0;
+  margin: 0;
+}
+
+.contenedor-pointshoot {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 15px;
+  width: 100%;
+}
+
+/* Galería de imágenes a la izquierda */
+.galeria-pointshoot {
+  flex: 0.9;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.galeria-pointshoot img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+  display: block;
+}
+
+/* Texto a la derecha */
+.texto-pointshoot-contenedor {
+  flex: 1.3;
+  padding-right: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(198, 238, 155);
+  padding-left: 60px;
+}
+
+.titulo-pointshoot {
+  font-size: 2.5rem;
+  color: #2b2b2b;
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.texto-pointshoot {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.tutoriales-basicos {
+  background-color: #fff;
+  padding: 80px 60px;
+}
+
+.contenedor-tutoriales {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 70px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.titulo-tutoriales {
+  font-size: 2.5rem;
+  color: #2b2b2b;
+  flex: 1.3;
+  text-align: left;
+}
+
+.texto-tutoriales {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+  text-align: justify;
+  flex: 1.3;
+}
+
+
+.tutorial-cargar-rollo {
+  display: flex;
+  align-items: stretch; /* ✅ hace que ambos lados tengan la misma altura */
+  justify-content: space-between;
+  padding: 0; /* para que calce bien con el resto del diseño */
+  background-color: #fff;
+  margin: 0;
+}
+
+.video-lado {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch; /* ✅ iguala la altura con el texto */
+  padding-left: 0;
+  margin: 0;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 100%; /* ✅ ocupa toda la altura disponible */
+  overflow: hidden;
+}
+
+.preview-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ✅ hace que la imagen se recorte sin deformarse */
+  display: block;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 28px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.play-button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.texto-lado {
+  flex: 1.2;
+  background-color: rgb(198, 238, 155);
+  color: #333;
+  padding: 60px;
+  border-radius: 0;
+  display: flex; /* ✅ centramos el contenido verticalmente */
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 15px;
+}
+
+.titulo-tutorial {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.texto-tutorial {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.tutorial-escanear {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* Invertimos el orden de los elementos */
+.tutorial-escanear .texto-lado {
+  order: 1;
+}
+
+.tutorial-escanear .video-lado {
+  order: 2;
+}
+.texto-blanco {
+  background-color: #fff;
+}
